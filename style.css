@@ -136,12 +136,18 @@ nav ul li:hover {
 }
 
 @media screen and (max-width: 768px) {
+    nav ul {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
     .products-list {
         grid-template-columns: repeat(2, minmax(250px, 1fr));
     }
 }
 
 @media screen and (max-width: 480px) {
+
     .products-list {
         grid-template-columns: 1fr;
     }

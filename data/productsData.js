@@ -5,7 +5,7 @@ export default [
     price: 129.99,
     rating: 4.5,
     likes: 145,
-    imgUrl: "./assets/headphone-1.jpg",
+    imgUrl: "https://imgs.search.brave.com/aSdZ2e5S0E8g_aUn-KxgBmrkMpf7V5IqO1D1w3OhULQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjgv/NzY3LzEzOC9zbWFs/bC93aXJlbGVzcy1o/ZWFkcGhvbmVzLW9u/LW5ldXRyYWwtYmFj/a2dyb3VuZC1tb2Rl/cm4tYXVkaW8tdGVj/aG5vbG9neS1mb3It/bXVzaWMtYW5kLXBv/ZGNhc3RzLWNvbWZv/cnRhYmxlLWxpc3Rl/bmluZy1leHBlcmll/bmNlLXBob3RvLmpw/Zw",
     category: "Accessories",
   },
   {
@@ -13,7 +13,7 @@ export default [
     price: 199.99,
     rating: 4.8,
     likes: 230,
-    imgUrl: "./assets/headphone-2.jpg",
+    imgUrl: "https://imgs.search.brave.com/Ll2Z-X8RJYAH7C4FYzmTs1Uqa2zIgDI_8B_Re4XUHak/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9idXJz/dC5zaG9waWZ5Y2Ru/LmNvbS9waG90b3Mv/YmxhY2stYW5kLXdo/aXRlLWJsYWNrLWhl/YWRwaG9uZXMuanBn/P3dpZHRoPTEwMDAm/Zm9ybWF0PXBqcGcm/ZXhpZj0wJmlwdGM9/MA",
     category: "Accessories",
   },
   {
@@ -21,7 +21,7 @@ export default [
     price: 89.99,
     rating: 4.3,
     likes: 98,
-    imgUrl: "./assets/headphone-3.jpg",
+    imgUrl: "https://imgs.search.brave.com/14_8lsUcOSK9jDhBqsZTqM7ily9iOC4za1IS-XweX3Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9oZWFkcGhvbmVz/LWRhcmstYmxhY2st/YmFja2dyb3VuZF82/ODc0Ny0xMDYuanBn/P3NlbXQ9YWlzX2h5/YnJpZCZ3PTc0MCZx/PTgw",
     category: "Accessories",
   },
   // Laptops
@@ -30,7 +30,7 @@ export default [
     price: 1299.99,
     rating: 4.7,
     likes: 320,
-    imgUrl: "./assets/lab-1.jpg",
+    imgUrl: "https://imgs.search.brave.com/2y3FMoW4-fxDKr2g9wRYu4aMwdWO-0wPX19MvHg8Lmk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL2lt/YWdlcy9nL2U2UUFB/T1N3WTh0ZVBCR2Yv/cy1sOTYwLndlYnA",
     category: "Laptops",
   },
   {
@@ -38,7 +38,7 @@ export default [
     price: 1899.99,
     rating: 4.9,
     likes: 456,
-    imgUrl: "./assets/lab-2.jpg",
+    imgUrl: "https://imgs.search.brave.com/HUDjPF5Mxb1guNu775FP593LVKFmXPxWQmuG6bIrkSM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzA4LzcxLzMxLzgw/LzM2MF9GXzg3MTMx/ODA2Nl85VzlLc0hE/SXpiNUVKazRaSU54/R2ZXSTRseFQ1RGRE/My5qcGc",
     category: "Laptops",
   },
   {
@@ -46,7 +46,7 @@ export default [
     price: 999.99,
     rating: 4.4,
     likes: 187,
-    imgUrl: "./assets/lab-3.jpg",
+    imgUrl: "https://imgs.search.brave.com/bjoHwiYXFXP6Di4axlbYQsDuJQPT4zBwtNI71qtW4cg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTI0/MTQ5NjAwNy9waG90/by9hLWhwLXNwZWN0/cmUteDM2MC00ay1v/bGVkLWxhcHRvcC1j/b21wdXRlci10YWtl/bi1vbi1vY3RvYmVy/LTgtMjAyMS5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9bVE3/WjNiclNybW9YSkhH/ZS1VaVlrRk9RMl8x/NFRsNDRoVXJfY0Qt/TFJqWT0",
     category: "Laptops",
   },
   {
@@ -54,7 +54,7 @@ export default [
     price: 649.99,
     rating: 4.2,
     likes: 156,
-    imgUrl: "./assets/lab-4.jpg",
+    imgUrl: "https://imgs.search.brave.com/Mk9t5OHG6zC3KLw6jiqhXE3eHwaO0mjADiQKk3tPlrY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wbHVz/LnVuc3BsYXNoLmNv/bS9wcmVtaXVtX3Bo/b3RvLTE2ODE1NjY5/MjUyNDYtY2M1ODRh/NDRkN2ZlP2ZtPWpw/ZyZxPTYwJnc9MzAw/MCZhdXRvPWZvcm1h/dCZmaXQ9Y3JvcCZp/eGxpYj1yYi00LjEu/MCZpeGlkPU0zd3hN/akEzZkRCOE1IeHpa/V0Z5WTJoOE1YeDhi/R0Z3ZEc5d2MzeGxi/bnd3Zkh3d2ZIeDhN/QT09",
     category: "Laptops",
   },
   // Phones
@@ -63,7 +63,7 @@ export default [
     price: 999.99,
     rating: 4.8,
     likes: 567,
-    imgUrl: "./assets/phone-1.jpg",
+    imgUrl: "https://private-user-images.githubusercontent.com/113840692/557794281-714d5401-11d2-465f-9dd1-19ef9eb7881d.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzI1ODIzMDYsIm5iZiI6MTc3MjU4MjAwNiwicGF0aCI6Ii8xMTM4NDA2OTIvNTU3Nzk0MjgxLTcxNGQ1NDAxLTExZDItNDY1Zi05ZGQxLTE5ZWY5ZWI3ODgxZC5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMzAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDMwM1QyMzUzMjZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZjY0ZDI5OTE0YzZmY2IwMWNjMzgwMmViZjEwYjhhNmM0NzA4YWQ0YmNiYTllMTU3NWEwMDBmMTUyOWFjMjc2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.34PAxBjfoAphcbovGJf5gu8L4g9X-sA7C4f6TW_UpCA",
     category: "Phones",
   },
   {
@@ -71,7 +71,7 @@ export default [
     price: 799.99,
     rating: 4.6,
     likes: 432,
-    imgUrl: "./assets/phone-2.jpg",
+    imgUrl: "https://imgs.search.brave.com/Wn29sPMM92AWEOgpZ6Rmo-6gMzs_mrG2QH3Gjlfx604/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucGV4ZWxzLmNv/bS9waG90b3MvNjM2/OTAvcGV4ZWxzLXBo/b3RvLTYzNjkwLmpw/ZWc_YXV0bz1jb21w/cmVzcyZjcz10aW55/c3JnYiZkcHI9MSZ3/PTUwMA",
     category: "Phones",
   },
   {
@@ -79,7 +79,7 @@ export default [
     price: 299.99,
     rating: 4.1,
     likes: 234,
-    imgUrl: "./assets/phone-3.jpg",
+    imgUrl: "https://imgs.search.brave.com/fw4Xt0_UTUq7BLpZD3kjCl35Q22dqhzUbX5M3XiaWxE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucGV4ZWxzLmNv/bS9waG90b3MvMTA5/MjY0NC9wZXhlbHMt/cGhvdG8tMTA5MjY0/NC5qcGVnP2F1dG89/Y29tcHJlc3MmY3M9/dGlueXNyZ2ImZHBy/PTEmdz01MDA",
     category: "Phones",
   },
   {
@@ -87,7 +87,7 @@ export default [
     price: 1199.99,
     rating: 4.9,
     likes: 678,
-    imgUrl: "./assets/phone-4.jpg",
+    imgUrl: "https://imgs.search.brave.com/Q64ZqQUJhxxov5O2UMxr7OJTXlwKi_WeqH3oO-5t_rc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjIw/MjU0MzY0MC9waG90/by9mbG9hdGluZy1z/bWFydHBob25lLW1v/Y2t1cC13aXRoLWJs/YW5rLXdoaXRlLXNj/cmVlbi1pc29sYXRl/ZC1vbi1ibHVlLWJh/Y2tncm91bmQud2Vi/cD9hPTEmYj0xJnM9/NjEyeDYxMiZ3PTAm/az0yMCZjPTYyeEh5/YlU3WnROOU9uUk5K/OFFfY3A2MUdfQ3Z6/ZHZ6R0dZamVhRVFR/U3c9",
     category: "Phones",
   },
   {
@@ -95,7 +95,7 @@ export default [
     price: 599.99,
     rating: 4.3,
     likes: 289,
-    imgUrl: "./assets/phone-5.jpg",
+    imgUrl: "https://imgs.search.brave.com/o4yAXco56lpCgLrzleLmNy7cy2TR0-K1zCugb8oBuXg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE1/MTE3MDcxNzE2MzQt/NWY4OTdmZjAyYWE5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU0zd3hNakEzZkRC/OE1IeHpaV0Z5WTJo/OE5ueDhjMjFoY25S/d2FHOXVaWHhsYm53/d2ZId3dmSHg4TUE9/PQ",
     category: "Phones",
   },
   // Smart Watches
@@ -104,7 +104,7 @@ export default [
     price: 249.99,
     rating: 4.5,
     likes: 312,
-    imgUrl: "./assets/smartw-1.jpg",
+    imgUrl: "https://imgs.search.brave.com/zd_pY1fZUhlm_v79AbsxVTjrACbL9YYAK91sCszhS88/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjkv/NjQwLzE2NC9zbWFs/bC9zdHlsaXNoLXBp/bmstc21hcnR3YXRj/aC1vbi12aWJyYW50/LWJhY2tncm91bmQt/cGhvdG8uanBn",
     category: "Accessories",
   },
   {
@@ -112,7 +112,7 @@ export default [
     price: 399.99,
     rating: 4.7,
     likes: 421,
-    imgUrl: "./assets/smartw-2.jpg",
+    imgUrl: "https://imgs.search.brave.com/POTAnJjmZeeZU29RaX9A-f9wIHBRwNKNicUCOsd32-0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzIv/NDQ4LzE3OC9zbWFs/bC9zbGVlay1ibGFj/ay1zbWFydHdhdGNo/LXdpdGgtdmlicmFu/dC1zY3JlZW4tZGlz/cGxheXMtbW9kZXJu/LXRlY2hub2xvZ3kt/YW5kLWNvbm5lY3Rp/dml0eS1pbi1zdHls/aXNoLWRlc2lnbi1l/bGVtZW50LXBob3Rv/LmpwZw",
     category: "Accessories",
   },
 ];
